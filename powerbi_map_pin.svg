@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+  <title>Map Location Pin</title>
+  <path d="M64 8C39.7 8 20 27.7 20 52c0 33.1 44 68 44 68s44-34.9 44-68C108 27.7 88.3 8 64 8Z" fill="#2563EB"/>
+  <circle cx="64" cy="52" r="19" fill="#FFFFFF"/>
+  <circle cx="64" cy="52" r="9" fill="#2563EB"/>
+</svg>
