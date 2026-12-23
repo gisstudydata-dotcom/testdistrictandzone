@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" fill="none">
+  <title>Shop icon</title>
+  <g stroke="#263238" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M20 48h88v61H20z" fill="#FFFFFF"/>
+    <path d="M16 48 25 20h78l9 28" fill="#E8F1F5"/>
+    <path d="M16 48c0 9 7 16 16 16s16-7 16-16c0 9 7 16 16 16s16-7 16-16c0 9 7 16 16 16s16-7 16-16" fill="#90CAF9"/>
+    <path d="M48 109V79h32v30"/>
+    <path d="M88 79h10v15H88z" fill="#FFFFFF"/>
+  </g>
+</svg>
